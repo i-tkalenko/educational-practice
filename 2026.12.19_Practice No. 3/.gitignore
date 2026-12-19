@@ -1,0 +1,21 @@
+gitignore
+# Окружение
+.venv*/
+venv/
+env/
+
+# Данные (исходники)
+data/
+
+# Картинки из ноутбуков
+notebooks/imgs/
+
+# Jupyter и Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ноутбуки, которые не нужно коммитить
+notebooks/WordEmdeddings.ipynb
+notebooks/Синонимическая_близость_и_алгебраические_операции_над_векторами.ipynb
+notebooks/python_version.ipynb
